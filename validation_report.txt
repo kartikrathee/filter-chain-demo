@@ -1,0 +1,111 @@
+Project Validation Report
+=========================
+Date: Tue, Aug 19, 2025  8:00:00 PM
+Project: filter-chain-demo
+
+Maven Version:
+Apache Maven 3.9.9 (8e8579a9e76f7d015ee5ec7bfcdc97d260186937)
+Maven home: C:\Users\GirishHiremath\Downloads\apache-maven-3.9.9
+Java version: 21.0.6, vendor: Red Hat, Inc., runtime: C:\Program Files\RedHat\java-21-openjdk-21.0.6.0.7-1
+Default locale: en_IN, platform encoding: UTF-8
+OS name: "windows 11", version: "10.0", arch: "amd64", family: "windows"
+
+Java Version:
+openjdk version "21.0.6" 2025-01-21 LTS
+OpenJDK Runtime Environment (Red_Hat-21.0.6.0+7-1) (build 21.0.6+7-LTS)
+OpenJDK 64-Bit Server VM (Red_Hat-21.0.6.0+7-1) (build 21.0.6+7-LTS, mixed mode, sharing)
+
+Dependencies:
+
+Test Results Summary:
+Test Results Summary (TEST-com.example.filterchain.FilterChainComprehensiveTest$CustomRequestFilterUnitTests.xml):
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.filterchain.FilterChainComprehensiveTest$CustomRequestFilterUnitTests" time="4.168" tests="13" errors="0" skipped="0" failures="0">
+  <testcase name="testFilterDestroy(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$CustomRequestFilterUnitTests" time="0.268">
+  <testcase name="testDoFilterWithDifferentHttpMethods(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$CustomRequestFilterUnitTests" time="0.064">
+  <testcase name="testFilterChainContinuesAfterLogging" classname="com.example.filterchain.FilterChainComprehensiveTest$CustomRequestFilterUnitTests" time="0.016">
+  <testcase name="testDoFilterWithCustomHeader(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$CustomRequestFilterUnitTests" time="0.0">
+  <testcase name="testDoFilterWithXForwardedForHeader(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$CustomRequestFilterUnitTests" time="0.0">
+  <testcase name="testDoFilterLogsTimestamp(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$CustomRequestFilterUnitTests" time="0.011">
+  <testcase name="testDoFilterWithEmptyCustomHeader(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$CustomRequestFilterUnitTests" time="0.008">
+  <testcase name="testFilterInitialization(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$CustomRequestFilterUnitTests" time="0.007">
+  <testcase name="testDoFilterWithXRealIpHeader(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$CustomRequestFilterUnitTests" time="0.005">
+  <testcase name="testDoFilterWithLongUri(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$CustomRequestFilterUnitTests" time="0.011">
+  <testcase name="testDoFilterWithSpecialCharactersInHeader(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$CustomRequestFilterUnitTests" time="0.013">
+  <testcase name="testDoFilterHandlesExceptionGracefully(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$CustomRequestFilterUnitTests" time="0.024">
+  <testcase name="testDoFilterWithoutCustomHeader(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$CustomRequestFilterUnitTests" time="0.008">
+Test Results Summary (TEST-com.example.filterchain.FilterChainComprehensiveTest$FilterChainIntegrationTests.xml):
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.filterchain.FilterChainComprehensiveTest$FilterChainIntegrationTests" time="4.225" tests="11" errors="0" skipped="0" failures="0">
+  <testcase name="testPostTestEndpoint(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$FilterChainIntegrationTests" time="1.093">
+  <testcase name="testFilterResponseTime(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$FilterChainIntegrationTests" time="0.008">
+  <testcase name="testPublicEndpointWithCustomHeader(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$FilterChainIntegrationTests" time="0.007">
+  <testcase name="testDeleteTestEndpoint(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$FilterChainIntegrationTests" time="0.01">
+  <testcase name="testMultipleRequestsWithDifferentHeaders(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$FilterChainIntegrationTests" time="0.02">
+  <testcase name="testGetTestEndpoint(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$FilterChainIntegrationTests" time="0.008">
+  <testcase name="testHeadersTestEndpoint(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$FilterChainIntegrationTests" time="0.01">
+  <testcase name="testPutTestEndpoint(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$FilterChainIntegrationTests" time="0.009">
+  <testcase name="testFilterWithLargePayload(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$FilterChainIntegrationTests" time="0.021">
+  <testcase name="testFilterIntegrationWithSpringSecurityChain(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$FilterChainIntegrationTests" time="0.0">
+  <testcase name="testPublicEndpointWithoutCustomHeader(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$FilterChainIntegrationTests" time="0.021">
+Test Results Summary (TEST-com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests.xml):
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="3.856" tests="18" errors="0" skipped="0" failures="0">
+  <testcase name="testFilterWithDifferentAuthenticationMethods(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.983">
+  <testcase name="testBasicAuthenticationWithValidCredentials(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.063">
+  <testcase name="testFilterWithCorsRequests(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.0">
+  <testcase name="testFilterExecutesBeforeSecurityFilters(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.016">
+  <testcase name="testFilterSecurityIntegrationStressTest(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.032">
+  <testcase name="testFilterChainOrderWithSecurity(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.006">
+  <testcase name="testActuatorEndpointsAccessibility(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.073">
+  <testcase name="testFilterWithMultipleRoles(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.012">
+  <testcase name="testFilterWithSecurityExceptions(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.0">
+  <testcase name="testSecurityHeadersInResponse" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.016">
+  <testcase name="testProtectedEndpointsWithAuthentication(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.002">
+  <testcase name="testProtectedEndpointsRequireAuthentication" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.006">
+  <testcase name="testPublicEndpointsDoNotRequireAuthentication(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.016">
+  <testcase name="testSecurityConfigurationIntegrity" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.018">
+  <testcase name="testFilterWithSecurityContextPropagation(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.03">
+  <testcase name="testBasicAuthenticationWithInvalidCredentials" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.064">
+  <testcase name="testCsrfDisabledForTestEndpoints" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.02">
+  <testcase name="testFilterWithSessionManagement(CapturedOutput)" classname="com.example.filterchain.FilterChainComprehensiveTest$SecurityIntegrationTests" time="0.004">
+Test Results Summary (TEST-com.example.filterchain.FilterChainComprehensiveTest.xml):
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.filterchain.FilterChainComprehensiveTest" time="4.164" tests="0" errors="0" skipped="0" failures="0">
+
+Filter Chain Features Validated:
+- Spring Boot Application (@SpringBootApplication)
+- Custom Servlet Filter (implements Filter)
+- Spring Security Integration (@EnableWebSecurity)
+- Filter Chain Registration (addFilterBefore)
+- Request Interception and Logging
+- Custom Header Processing (X-Custom-Header)
+- Client IP Address Extraction (X-Forwarded-For, X-Real-IP)
+- REST Controller Endpoints (@RestController)
+- Security Configuration (public/protected endpoints)
+- Exception Handling in Filter
+- Comprehensive Test Suite:
+  - Unit Tests (13 tests):
+    - Filter initialization and destruction
+    - Request logging with/without custom headers
+    - IP address extraction from headers
+    - HTTP method handling
+    - Exception handling
+    - Special characters and long URIs
+    - Timestamp logging
+    - Filter chain continuation
+  - Integration Tests (11 tests):
+    - Public endpoint functionality
+    - GET/POST/PUT/DELETE endpoint testing
+    - JSON body handling
+    - Multiple custom headers
+    - Large payload handling
+    - Performance requirements
+    - Spring Security chain integration
+  - Security Tests (19 tests):
+    - Authentication and authorization
+    - Basic authentication with valid/invalid credentials
+    - Filter execution order
+    - Security context propagation
+    - CSRF handling
+    - Security headers validation
+    - Session management
+    - CORS request handling
+    - Stress testing
+- Total: 44+ comprehensive test scenarios

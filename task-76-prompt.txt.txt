@@ -1,0 +1,5 @@
+API request filter chain
+
+Description: Create a custom Java Servlet Filter and register it in the Spring Security filter chain. The filter should intercept incoming requests, perform a simple action like logging a custom header, and then pass the request and response objects down the chain using chain.doFilter().
+
+Skills Tested: Java Servlet API (Filter), Spring Security filter chain, and request interception.
